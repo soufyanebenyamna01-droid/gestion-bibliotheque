@@ -21,3 +21,6 @@ htmlcov/
 Thumbs.db
 # Journaux
 *.log
+# Outils d'automatisation
+.tox/
+.nox/
